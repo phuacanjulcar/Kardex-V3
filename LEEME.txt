@@ -1,0 +1,15 @@
+# 💻 La Matriz: App de Escritorio (Kardex V3)
+
+## 📌 Resumen
+Es la aplicación madre, construida en Python con **Tkinter/CustomTkinter**. Pensada para las computadoras de los oficinistas y administradores. Es rápida, robusta y diseñada para la captura intensiva de datos usando el teclado numérico.
+
+## ⚙️ Funciones Principales
+- Recepción masiva de productos.
+- Generación nativa de PDFs (Vales de Despacho, Guías de Remisión).
+- Modo Oscuro, y atajos de teclado para alta productividad.
+
+## 🛡️ Evolución y Mejoras (Lo Precario vs Lo Actual)
+La V2 era extremadamente precaria porque escribía y leía archivos `.txt` y `.json` locales. Si la computadora se apagaba bruscamente, el archivo `.json` podía corromperse o quedar en blanco (pérdida total del inventario).
+**Mejoras Actuales:**
+- **Debouncer Anti-Spam:** Se implementó un parche en el núcleo de la conexión que impide procesar 2 veces un mismo clic. Si el mouse falla y da "doble-clic" rápido, la aplicación detecta el duplicado en milisegundos y lo anula, salvando el inventario de errores humanos.
+- **Wrapper SQL Dinámico:** Ahora la aplicación de escritorio ya no guarda nada localmente; es un "cliente tonto" que envía todo al Cerebro (Nube).

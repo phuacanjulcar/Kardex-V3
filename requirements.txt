@@ -1,0 +1,22 @@
+# Base de datos y entorno
+psycopg2-binary
+python-dotenv
+
+# Seguridad / autenticacion
+bcrypt
+
+# Interfaz grafica
+customtkinter
+Pillow
+
+# Reportes (PDF y Excel)
+reportlab
+num2words
+fpdf
+pandas
+openpyxl
+
+# Graficos y analitica (Dashboard)
+matplotlib
+numpy
+mplcursors
